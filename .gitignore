@@ -1,0 +1,10 @@
+# SnowSQL config and secrets
+~/.snowsql/config
+.env
+*.pem
+secrets/
+# Mac system files
+.DS_Store
+# node/python artifacts (if any)
+node_modules/
+__pycache__/

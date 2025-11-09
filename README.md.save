@@ -1,0 +1,13 @@
+# Snowflake Ingest Demo
+
+This project demonstrates a simple data load into Snowflake using:
+- Internal stage
+- COPY INTO command
+- A pipe to simulate Snowpipe
+
+### Steps
+1. Create table, stage, and pipe using `sql/create_table_stage_pipe.sql`
+2. Upload CSV to stage:
+   ```bash
+   snowsql -q "PUT file://./data/sample_emps.csv @emp_stage AUTO_COMPRESS=FALSE;"
+
